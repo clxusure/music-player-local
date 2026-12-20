@@ -5,12 +5,12 @@ It plays the music already on your PC, shows synced lyrics, and can tell Discord
 
 > The app interface is in **Spanish**. This README is in English.
 
-**Current version:** 1.6.0 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) &nbsp;|&nbsp; **License:** MIT
+**Current version:** 1.7.0 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) &nbsp;|&nbsp; **License:** MIT
 
 ## Download
 
-1. Open the [`downloads`](downloads) folder and download [`Lyra.exe`](downloads/Lyra.exe).
-2. Optional: check the file against [`SHA256.txt`](downloads/SHA256.txt):
+1. Go to the [**Releases**](../../releases/latest) page and download `Lyra.exe` from the latest release (**v1.7.0**).
+2. Optional: check the file against the SHA-256 listed in the release notes:
    `certutil -hashfile Lyra.exe SHA256` in Command Prompt.
 3. Double-click `Lyra.exe`. There is no installer, it is a single portable file.
 
@@ -29,6 +29,9 @@ Windows SmartScreen may warn about an "unknown publisher", because the file is n
 - **Sleep timer**: pause after N minutes or when the current song ends.
 - **Mini player** and an edge panel, plus a **tray icon**: Lyra keeps playing in the background when you close the window (use the tray icon to quit).
 - **Discord Rich Presence**: show the song, artist and cover in your Discord status.
+- **Library check**: songs deleted from the disk are removed from the library automatically.
+- **Filename cleanup**: tidies song file names (for example, strips "SpotDown" site tags and stray spaces in brackets) and keeps a record of the renames.
+- **Global shortcut** for the edge arrow: choose your own key combination (at least two of Ctrl, Alt, Shift or Win plus a key); it works even while Lyra is in the background.
 - **Export / import** your whole collection as a `.lyra` file (music, lyrics, playlists and settings) to move it to another PC.
 - Follows the Windows **light / dark** theme and only allows one open copy.
 
@@ -59,9 +62,9 @@ The Discord desktop app must be open. If it is closed, Lyra keeps retrying.
 ## Repository layout
 
 ```
-downloads/   Lyra.exe and its SHA-256 checksum
 docs/        Feature notes
 CHANGELOG.md Version history
+(Lyra.exe itself is published on the Releases page)
 LICENSE      MIT
 ```
 
