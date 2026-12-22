@@ -1,4 +1,4 @@
-# Lyra feature notes (v1.11.0)
+# Lyra feature notes (v1.12.0)
 
 Describes the Windows version, plus a section for Android. Names in *italics* are the Spanish labels shown in the app.
 
@@ -42,6 +42,7 @@ Rich Presence over the local Discord IPC pipe, with optional cover art. Since 1.
 
 ## Automatic updates (added in 1.10.0)
 - Lyra looks for a new release shortly after opening and every 12 hours.
+- **By hand** (added in 1.12.0): *Actualizar* next to *Ajustes* and *Buscar actualización* in the tray icon's menu on Windows; *Buscar actualización* in *Biblioteca y ajustes* on Android. Lyra answers that it is up to date, that it could not check, or that a new version is ready (Windows) or available (Android). On Windows it never restarts by itself.
 - **Windows**: each release carries a file (`lyra-update.txt`) with the version and SHA-256 of `Lyra.exe`, signed with a private key. Lyra refuses anything that does not match. If the folder does not allow changes, Lyra says so and stays as it is.
 - **Android**: the system only accepts an `.apk` signed with Lyra's own key, and always asks before installing.
 
