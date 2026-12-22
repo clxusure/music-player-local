@@ -1,4 +1,4 @@
-# Lyra feature notes (v1.10.1)
+# Lyra feature notes (v1.11.0)
 
 Describes the Windows version, plus a section for Android. Names in *italics* are the Spanish labels shown in the app.
 
@@ -12,6 +12,11 @@ Home (*Inicio*), Songs (*Canciones*), Artists (*Artistas*), Albums (*Álbumes*),
 
 ## Playback
 Play/pause, previous, next, seek, volume and mute, shuffle, repeat (off / one / all), queue, sleep timer, Windows taskbar integration (thumbnail buttons).
+
+## Selecting several songs (added in 1.11.0)
+- **Windows**: dragging from an empty spot (the blank part of a row, the space below the songs or the title area) draws a box that selects every song it touches. Ctrl or Shift adds to the selection, and Ctrl and a click adds or removes one song. Dragging a cover or a title still takes the song to a playlist.
+- **Android**: holding a song selects it, and dragging selects more; a tap adds or removes one. The buttons at the top work on the whole selection.
+- The queue works with one song at a time.
 
 ## Lyrics
 - Files: `.lrc` and `.txt`; timestamps `[mm:ss.xx]`, enhanced word tags `<mm:ss.xx>`, and metadata tags (`ti`, `ar`, `al`, `offset`, ...).
