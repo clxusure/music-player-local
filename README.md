@@ -5,7 +5,7 @@ It plays the music already on your PC or phone, shows synced lyrics, and can tel
 
 > The app interface is in **Spanish**. This README is in English.
 
-**Current version:** 1.10.1 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) and Android 8+ &nbsp;|&nbsp; **License:** MIT
+**Current version:** 1.11.0 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) and Android 8+ &nbsp;|&nbsp; **License:** MIT
 
 ## Download
 
@@ -30,6 +30,7 @@ The Android version has been tested on a virtual Android 13 device, not yet on a
 - **Local library**: search the whole PC for music, pick a single folder, or drag a folder onto the window. Formats: `.mp3`, `.m4a`, `.aac`, `.wma`, `.wav`, `.flac`, `.ogg`, `.opus` (what plays depends on the codecs in your Windows version).
 - **Browse by** Home, Songs, Artists, Albums and Recent, with a "most played" list and a greeting by time of day.
 - **Search** and **sort** the library.
+- **Select several songs**: on Windows, draw a box from an empty spot, as in File Explorer (Ctrl adds to the selection); on Android, hold a song and drag. Then queue them, add them to a playlist or export them together.
 - **Playlists**: create, rename, delete, drag songs onto them, save the queue as a playlist.
 - **Favorites** (heart button) and a **play queue** (play next, add to queue, clear, remove).
 - **Shuffle** and **repeat** (off, this song, whole playlist).

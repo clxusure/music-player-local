@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.11.0
+- New on Windows: select several songs by dragging a box from an empty spot, as in File Explorer. Hold Ctrl or Shift to add to the selection; the list scrolls when you drag past its edge.
+- New on Android: hold a song to select it and keep dragging to select more. The buttons at the top add the selection to the queue or to a playlist.
+- Changed on Android: holding a song selects it instead of opening its options, which are still in its three-dot button.
+
 ## 1.10.1
 - Fixed on Windows: copying the invitation of a room showed an error when another program was watching the clipboard (for example, RustDesk).
 - Fixed on Windows: closing Lyra during a room now deletes the borrowed songs right away, not the next time Lyra opens.
