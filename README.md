@@ -5,7 +5,7 @@ It plays the music already on your PC or phone, shows synced lyrics, and can tel
 
 > The app interface is in **Spanish**. This README is in English.
 
-**Current version:** 1.9.0 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) and Android 8+ &nbsp;|&nbsp; **License:** MIT
+**Current version:** 1.10.0 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) and Android 8+ &nbsp;|&nbsp; **License:** MIT
 
 ## Download
 
@@ -37,6 +37,8 @@ The Android version has been tested on a virtual Android 13 device, not yet on a
 - **Cover art**: can look up song covers on iTunes.
 - **Sleep timer**: pause after N minutes or when the current song ends.
 - **Mini player** and an edge panel, plus a **tray icon**: Lyra keeps playing in the background when you close the window (use the tray icon to quit).
+- **Listen together**: open a room and friends hear the same song at the same second, at home or over the internet. See [below](#listen-together).
+- **Automatic updates**: Lyra looks for new versions here and updates itself. See [below](#updates).
 - **Discord Rich Presence**: show the song, artist and cover in your Discord status.
 - **Library check**: songs deleted from the disk are removed from the library automatically.
 - **Filename cleanup**: tidies song file names (for example, strips "SpotDown" site tags and stray spaces in brackets) and keeps a record of the renames.
@@ -51,9 +53,30 @@ The Android version has been tested on a virtual Android 13 device, not yet on a
 - **Floating edge arrow** that opens a small player over other apps, with a quick settings button.
 - Layouts for **phone and tablet**.
 
-Tray icon, taskbar buttons and the keyboard shortcut are only on Windows.
+Tray icon, taskbar buttons, the keyboard shortcut and opening a room are only on Windows. Phones and tablets can join rooms.
 
 More detail in [`docs/FEATURES.md`](docs/FEATURES.md).
+
+## Listen together
+
+1. On a PC, choose **Escuchar juntos > Crear sala** and copy the invitation.
+2. Send it to a friend. They paste it in **Escuchar juntos**, in Lyra for Windows or Android.
+3. Accept them. You decide whether each person only listens or can also control the music.
+
+- Your PC is the server: it sends the song that is playing, so guests do not need to have it. The room ends when you close Lyra.
+- Guests only receive the current and the next song, in temporary files that Lyra deletes when they leave. People you let control the music can also see the titles in your library.
+- Everything between the Lyras is encrypted with a key that only travels in the invitation, so share it privately.
+- Friends outside your Wi-Fi connect through a free Cloudflare tunnel that is built into `Lyra.exe`: no account, no extra program and no router changes. Cloudflare gives no guarantee that this free service is always available, and at busy times it can take several minutes until people outside can join. Lyra tells you when the room is ready for them. You can turn it off before creating the room.
+- The first time you open a room, Windows may ask whether to allow Lyra on your network. Allow it so that people on the same Wi-Fi can connect directly.
+- Only share music you have the right to share.
+
+## Updates
+
+Since 1.10.0 Lyra looks for new versions on this Releases page. Older versions have to be updated by hand once.
+
+- **Windows**: Lyra downloads the new version, checks its signature and uses it the next time it opens, so your music is not interrupted. To use it right away, right-click the tray icon and choose to restart.
+- **Android**: Lyra tells you when there is a new version. Tap **Actualizar** and confirm in Android. Lyra closes when it is done, so open it again. The first time, Android asks you to allow Lyra to install apps.
+- To turn it off: **Ajustes > Actualizar Lyra automáticamente** on Windows, **Ajustes > Buscar versiones nuevas** on Android.
 
 ## Discord setup (optional)
 
@@ -67,14 +90,16 @@ Since 1.9.0 there is nothing to set up: no application ID is needed. Turn it on 
 - Android version: Android 8 or newer.
 - Windows version: Windows 10 or 11 (icons use the *Segoe Fluent Icons* font, with *Segoe MDL2 Assets* as fallback).
 - .NET Framework 4.x, already included in Windows 10/11.
-- Internet is only used for iTunes cover lookups and Discord status.
+- Internet is only used for iTunes cover lookups, Discord status, updates and rooms with people outside your Wi-Fi.
 
 ## Privacy
 
 - Your library, playlists and settings stay on your device (on Windows, `biblioteca.json` and related files in your user profile).
 - Cover lookup sends the song and artist name to the public iTunes Search API.
 - Discord status sends the song info to the Discord app on the same device. The Android version does this with the Discord Social SDK.
-- Lyra is a personal project, not affiliated with Discord or Apple.
+- Looking for updates only downloads a small file from GitHub. Nothing about you or your music is sent.
+- A room sends the current song, its lyrics and the names in the room to the people you accept. With the internet option on, that data passes encrypted through Cloudflare, under [Cloudflare's terms](https://www.cloudflare.com/website-terms/).
+- Lyra is a personal project, not affiliated with Discord, Apple or Cloudflare.
 
 ## Repository layout
 
@@ -88,3 +113,5 @@ LICENSE      MIT
 ## License
 
 [MIT](LICENSE)
+
+`Lyra.exe` includes [cloudflared](https://github.com/cloudflare/cloudflared) 2026.12.2 by Cloudflare, unmodified, under the [Apache License 2.0](https://github.com/cloudflare/cloudflared/blob/master/LICENSE).

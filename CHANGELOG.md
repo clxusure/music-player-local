@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.10.0
+- New: listen together (*Escuchar juntos*). Open a room on a PC and friends join from Windows or Android with an invitation, on the same Wi-Fi or over the internet.
+- The host accepts each person and chooses who only listens and who can also control the music.
+- Rooms are encrypted, and guests do not need to have the songs.
+- New: Lyra updates itself. On Windows the new version is used the next time Lyra opens; on Android Lyra tells you and you confirm. It can be turned off in settings.
+- `Lyra.exe` now includes Cloudflare's free tunnel program, so the file is bigger (about 18 MB).
+
 ## 1.9.0
 - New: Lyra for Android 8 or newer (`Lyra.apk`), for phones and tablets, with a lock screen player, three home screen widgets and a floating edge arrow.
 - `.lyra` files move your music, lyrics, favorites, playlists and settings between PC and phone.
