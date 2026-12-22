@@ -1,4 +1,4 @@
-# Lyra feature notes (v1.9.0)
+# Lyra feature notes (v1.10.0)
 
 Describes the Windows version, plus a section for Android. Names in *italics* are the Spanish labels shown in the app.
 
@@ -23,6 +23,22 @@ A `.lyra` file bundles music, lyrics, playlists and settings. It can export ever
 
 ## Discord
 Rich Presence over the local Discord IPC pipe, with optional cover art. Since 1.9.0 no application ID is needed. On Android it goes through the Discord Social SDK to the Discord app on the phone.
+
+## Listen together (added in 1.10.0)
+- **Open a room** (*Escuchar juntos > Crear sala*), only on Windows. Up to 10 people; each one has to be accepted.
+- **Roles**: *Solo escucha* hears the music. *Puede controlar la música* can also play, pause, skip, seek and add songs from the host's library to the queue. The host's PC checks every request.
+- **Sync**: guests follow the host's position and correct themselves. The next song is sent in advance.
+- A listener's pause is only for them; when they press play they catch up with the room.
+- If the connection drops, guests reconnect on their own without asking again.
+- When a guest leaves, their own song and queue come back as they were.
+- **Over the internet**: Lyra checks from outside that the room can be reached before saying so. Until then the invitation only works on the same Wi-Fi.
+- **Security**: AES-256 with an HMAC-SHA256 signature on every packet, with new keys for each connection.
+- Known limit: the format must be one the guest's device can play. Android cannot play `.wma`.
+
+## Automatic updates (added in 1.10.0)
+- Lyra looks for a new release shortly after opening and every 12 hours.
+- **Windows**: each release carries a file (`lyra-update.txt`) with the version and SHA-256 of `Lyra.exe`, signed with a private key. Lyra refuses anything that does not match. If the folder does not allow changes, Lyra says so and stays as it is.
+- **Android**: the system only accepts an `.apk` signed with Lyra's own key, and always asks before installing.
 
 ## Android (added in 1.9.0)
 - **Lock screen player** (*Reproductor en la pantalla de bloqueo*): off by default; needs the "display over other apps" permission. Swiping up unlocks the phone; the X closes it and the music keeps playing.
