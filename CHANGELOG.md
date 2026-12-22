@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.12.0
+- New on Windows: look for updates whenever you want, with the *Actualizar* button next to *Ajustes* or *Buscar actualización* in the tray icon's menu. Lyra says whether you already have the latest version, or downloads the new one and offers to restart.
+- New on Android: *Buscar actualización* in *Biblioteca y ajustes*, below *Widgets*.
+- Changed on Windows: the window can no longer be made narrower than 1200 pixels (before, 1080), to make room for the new button.
+
 ## 1.11.0
 - New on Windows: select several songs by dragging a box from an empty spot, as in File Explorer. Hold Ctrl or Shift to add to the selection; the list scrolls when you drag past its edge.
 - New on Android: hold a song to select it and keep dragging to select more. The buttons at the top add the selection to the queue or to a playlist.

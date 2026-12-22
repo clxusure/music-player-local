@@ -5,7 +5,7 @@ It plays the music already on your PC or phone, shows synced lyrics, and can tel
 
 > The app interface is in **Spanish**. This README is in English.
 
-**Current version:** 1.11.0 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) and Android 8+ &nbsp;|&nbsp; **License:** MIT
+**Current version:** 1.12.0 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) and Android 8+ &nbsp;|&nbsp; **License:** MIT
 
 ## Download
 
@@ -39,7 +39,7 @@ The Android version has been tested on a virtual Android 13 device, not yet on a
 - **Sleep timer**: pause after N minutes or when the current song ends.
 - **Mini player** and an edge panel, plus a **tray icon**: Lyra keeps playing in the background when you close the window (use the tray icon to quit).
 - **Listen together**: open a room and friends hear the same song at the same second, at home or over the internet. See [below](#listen-together).
-- **Automatic updates**: Lyra looks for new versions here and updates itself. See [below](#updates).
+- **Automatic updates**: Lyra looks for new versions here and updates itself, and you can also check by hand. See [below](#updates).
 - **Discord Rich Presence**: show the song, artist and cover in your Discord status.
 - **Library check**: songs deleted from the disk are removed from the library automatically.
 - **Filename cleanup**: tidies song file names (for example, strips "SpotDown" site tags and stray spaces in brackets) and keeps a record of the renames.
@@ -77,6 +77,7 @@ Since 1.10.0 Lyra looks for new versions on this Releases page. Older versions h
 
 - **Windows**: Lyra downloads the new version, checks its signature and uses it the next time it opens, so your music is not interrupted. To use it right away, right-click the tray icon and choose to restart.
 - **Android**: Lyra tells you when there is a new version. Tap **Actualizar** and confirm in Android. Lyra closes when it is done, so open it again. The first time, Android asks you to allow Lyra to install apps.
+- **Check by hand** (since 1.12.0): on Windows, press **Actualizar** next to **Ajustes**, or right-click the tray icon and choose **Buscar actualización**; on Android, open **Biblioteca y ajustes > Buscar actualización**. This also works with automatic updates turned off.
 - To turn it off: **Ajustes > Actualizar Lyra automáticamente** on Windows, **Ajustes > Buscar versiones nuevas** on Android.
 
 ## Discord setup (optional)
