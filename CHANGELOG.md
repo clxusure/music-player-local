@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.1
+- Fixed on Windows: copying the invitation of a room showed an error when another program was watching the clipboard (for example, RustDesk).
+- Fixed on Windows: closing Lyra during a room now deletes the borrowed songs right away, not the next time Lyra opens.
+
 ## 1.10.0
 - New: listen together (*Escuchar juntos*). Open a room on a PC and friends join from Windows or Android with an invitation, on the same Wi-Fi or over the internet.
 - The host accepts each person and chooses who only listens and who can also control the music.
