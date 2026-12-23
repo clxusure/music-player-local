@@ -5,7 +5,7 @@ It plays the music already on your PC or phone, shows synced lyrics, and can tel
 
 > The app interface is in **Spanish**. This README is in English.
 
-**Current version:** 1.12.1 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) and Android 8+ &nbsp;|&nbsp; **License:** MIT
+**Current version:** 1.12.2 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) and Android 8+ &nbsp;|&nbsp; **License:** MIT
 
 ## Download
 

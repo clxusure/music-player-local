@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.12.2
+- Fixed on Windows: with some MP3 files, skipping to another part of the song or resuming it halfway left the lyrics and the time bar behind the sound, by up to 10 seconds. Now they match wherever you skip.
+- Fixed on Windows: in other MP3 files with a variable bitrate, the same jump could be about half a second off.
+
 ## 1.12.1
 - Fixed on Android: opening *Biblioteca y ajustes* before Lyra had finished loading showed "Tienes la undefined" and every setting as turned off. Now it opens as soon as Lyra is ready.
 
