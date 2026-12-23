@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.12.1
+- Fixed on Android: opening *Biblioteca y ajustes* before Lyra had finished loading showed "Tienes la undefined" and every setting as turned off. Now it opens as soon as Lyra is ready.
+
 ## 1.12.0
 - New on Windows: look for updates whenever you want, with the *Actualizar* button next to *Ajustes* or *Buscar actualización* in the tray icon's menu. Lyra says whether you already have the latest version, or downloads the new one and offers to restart.
 - New on Android: *Buscar actualización* in *Biblioteca y ajustes*, below *Widgets*.
