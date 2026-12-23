@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.13.0
+- New on Windows: *Iniciar Lyra al encender la PC*, in *Ajustes*. Lyra waits silently next to the clock, without opening its window. It is off until you turn it on.
+- Changed on Windows: Lyra opens faster (about 1.2 seconds instead of 1.5 on the PC used for testing).
+
 ## 1.12.2
 - Fixed on Windows: with some MP3 files, skipping to another part of the song or resuming it halfway left the lyrics and the time bar behind the sound, by up to 10 seconds. Now they match wherever you skip.
 - Fixed on Windows: in other MP3 files with a variable bitrate, the same jump could be about half a second off.

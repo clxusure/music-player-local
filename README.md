@@ -5,7 +5,7 @@ It plays the music already on your PC or phone, shows synced lyrics, and can tel
 
 > The app interface is in **Spanish**. This README is in English.
 
-**Current version:** 1.12.2 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) and Android 8+ &nbsp;|&nbsp; **License:** MIT
+**Current version:** 1.13.0 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) and Android 8+ &nbsp;|&nbsp; **License:** MIT
 
 ## Download
 
@@ -38,6 +38,7 @@ The Android version has been tested on a virtual Android 13 device, not yet on a
 - **Cover art**: can look up song covers on iTunes.
 - **Sleep timer**: pause after N minutes or when the current song ends.
 - **Mini player** and an edge panel, plus a **tray icon**: Lyra keeps playing in the background when you close the window (use the tray icon to quit).
+- **Start with Windows** (optional): turn on **Ajustes > Iniciar Lyra al encender la PC** and Lyra waits silently next to the clock.
 - **Listen together**: open a room and friends hear the same song at the same second, at home or over the internet. See [below](#listen-together).
 - **Automatic updates**: Lyra looks for new versions here and updates itself, and you can also check by hand. See [below](#updates).
 - **Discord Rich Presence**: show the song, artist and cover in your Discord status.
