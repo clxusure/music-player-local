@@ -1,4 +1,4 @@
-# Lyra feature notes (v1.12.1)
+# Lyra feature notes (v1.12.2)
 
 Describes the Windows version, plus a section for Android. Names in *italics* are the Spanish labels shown in the app.
 
