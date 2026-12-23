@@ -1,4 +1,4 @@
-# Lyra feature notes (v1.12.2)
+# Lyra feature notes (v1.13.0)
 
 Describes the Windows version, plus a section for Android. Names in *italics* are the Spanish labels shown in the app.
 
@@ -53,6 +53,7 @@ Rich Presence over the local Discord IPC pipe, with optional cover art. Since 1.
 - **Background playback**, headphone buttons, sleep timer and `.lyra` import and export.
 
 ## Added in 1.7.0
+- **Start with Windows** (*Iniciar Lyra al encender la PC*, added in 1.13.0, off at first): Lyra starts without a window and waits next to the clock. It can also be turned off in the Task Manager. If `Lyra.exe` is moved to another folder, turn it on again.
 - **Edge arrow shortcut**: a global key combination (at least two of Ctrl, Alt, Shift, Win plus another key) that toggles the edge arrow, even when Lyra is running in the background. Lyra warns if another app already uses the combination; Esc cancels and Del removes the shortcut.
 - **Library check**: songs that were deleted from the disk are dropped from the library.
 - **Filename cleanup**: removes "SpotDown" site tags and stray spaces inside brackets from song names, and writes the renames to a `nombres.csv` log.
