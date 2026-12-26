@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.14.0
+- New: *Añadir foto…* in a song's options, to choose your own picture as its cover. It is kept inside Lyra, so the music file is not changed, and it is included in `.lyra` files.
+- New: *Borrar también el archivo…*, below *Quitar de Canciones*, takes songs out of Lyra and deletes their files too. They go to the Recycle Bin on Windows and to the system trash on Android 11 or newer; on USB drives, network folders and older Android versions they are deleted for good.
+
 ## 1.13.0
 - New on Windows: *Iniciar Lyra al encender la PC*, in *Ajustes*. Lyra waits silently next to the clock, without opening its window. It is off until you turn it on.
 - Changed on Windows: Lyra opens faster (about 1.2 seconds instead of 1.5 on the PC used for testing).

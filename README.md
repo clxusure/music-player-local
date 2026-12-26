@@ -5,7 +5,7 @@ It plays the music already on your PC or phone, shows synced lyrics, and can tel
 
 > The app interface is in **Spanish**. This README is in English.
 
-**Current version:** 1.13.0 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) and Android 8+ &nbsp;|&nbsp; **License:** MIT
+**Current version:** 1.14.0 &nbsp;|&nbsp; **Platform:** Windows (WPF, .NET Framework 4.x) and Android 8+ &nbsp;|&nbsp; **License:** MIT
 
 ## Download
 
@@ -35,17 +35,18 @@ The Android version has been tested on a virtual Android 13 device, not yet on a
 - **Favorites** (heart button) and a **play queue** (play next, add to queue, clear, remove).
 - **Shuffle** and **repeat** (off, this song, whole playlist).
 - **Synced lyrics**: import `.lrc` or `.txt` files, add, change or remove a lyric per song, and follow the current line while the song plays. Lyrics can also be shown with the spinning disc view.
-- **Cover art**: can look up song covers on iTunes.
+- **Cover art**: shows the cover inside each file, or a photo you choose for the song. For Discord, it can look up covers on iTunes.
 - **Sleep timer**: pause after N minutes or when the current song ends.
 - **Mini player** and an edge panel, plus a **tray icon**: Lyra keeps playing in the background when you close the window (use the tray icon to quit).
 - **Start with Windows** (optional): turn on **Ajustes > Iniciar Lyra al encender la PC** and Lyra waits silently next to the clock.
 - **Listen together**: open a room and friends hear the same song at the same second, at home or over the internet. See [below](#listen-together).
 - **Automatic updates**: Lyra looks for new versions here and updates itself, and you can also check by hand. See [below](#updates).
 - **Discord Rich Presence**: show the song, artist and cover in your Discord status.
+- **Delete songs**: take them out of Lyra and keep the files, or delete the files too (Recycle Bin on Windows).
 - **Library check**: songs deleted from the disk are removed from the library automatically.
 - **Filename cleanup**: tidies song file names (for example, strips "SpotDown" site tags and stray spaces in brackets) and keeps a record of the renames.
 - **Global shortcut** for the edge arrow: choose your own key combination (at least two of Ctrl, Alt, Shift or Win plus a key); it works even while Lyra is in the background.
-- **Export / import** your whole collection as a `.lyra` file (music, lyrics, playlists and settings) to move it to another PC, or between PC and phone.
+- **Export / import** your whole collection as a `.lyra` file (music, lyrics, photos, playlists and settings) to move it to another PC, or between PC and phone.
 - Follows the Windows **light / dark** theme and only allows one open copy.
 
 ### Only on Android
