@@ -1,4 +1,4 @@
-# Lyra feature notes (v1.13.0)
+# Lyra feature notes (v1.14.0)
 
 Describes the Windows version, plus a section for Android. Names in *italics* are the Spanish labels shown in the app.
 
@@ -6,6 +6,8 @@ Describes the Windows version, plus a section for Android. Names in *italics* ar
 - Scan the whole PC (*Buscar en el PC*), pick one folder (*Elegir carpeta*), or import a `.lyra` file (*Importar*).
 - The scan skips system and junk folders (Windows, Program Files, ProgramData, AppData, Recycle Bin, node_modules, OneDrive and similar) and reserved file names.
 - Songs can be removed from the library (*Quitar de Canciones*) and shown in Explorer (*Mostrar en la carpeta*). Files are not deleted.
+- **Deleting the file too** (*Borrar también el archivo…*, added in 1.14.0): asks first. On Windows the song and its `.lrc` go to the Recycle Bin, except on USB drives and network folders, where they are deleted for good. On Android 11 or newer the song goes to the system trash; on older versions it is deleted for good. If the song is playing, Lyra goes on with the next one.
+- **Photos** (*Añadir foto…*, *Cambiar foto…*, *Quitar foto*, added in 1.14.0): any picture as the cover of a song. It is kept inside Lyra and the music file is not changed. Discord cannot show it.
 
 ## Navigation
 Home (*Inicio*), Songs (*Canciones*), Artists (*Artistas*), Albums (*Álbumes*), Recent (*Recientes*), Favorites (*Favoritas*), playlists, search results.
@@ -24,7 +26,7 @@ Play/pause, previous, next, seek, volume and mute, shuffle, repeat (off / one / 
 - Two views: lyrics (*Ver la letra*) and the disc (*Ver el disco*).
 
 ## Collections (`.lyra`)
-A `.lyra` file bundles music, lyrics, playlists and settings. It can export everything, one playlist, only favorites, or the current selection, and warns if it comes from a newer Lyra.
+A `.lyra` file bundles music, lyrics, photos, playlists and settings. It can export everything, one playlist, only favorites, or the current selection, and warns if it comes from a newer Lyra.
 
 ## Discord
 Rich Presence over the local Discord IPC pipe, with optional cover art. Since 1.9.0 no application ID is needed. On Android it goes through the Discord Social SDK to the Discord app on the phone.
